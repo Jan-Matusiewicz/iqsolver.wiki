@@ -11,4 +11,11 @@ Every vertex is one of the following kind
     * name of variable. Could be integer as names will be automatically assigned
 
 Class hierarchy:
-Complex->Sequence->Map
+Vertex->SimpleVertex
+Vertex->ComplexVertex->SequenceVertex->MapVertex
+Vertex->VariableVertex
+
+Each vertex regardless of time has the following attributes:
+* virtual - boolean or maybe integer - virtuality
+* graph it belongs to
+* incoming and outgoing relations
