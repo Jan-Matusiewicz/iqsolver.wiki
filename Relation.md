@@ -6,6 +6,8 @@ List of relations labels:
 * Internal
     * next - points to the next element in a sequence 
     * maps -> points from key to value in a map
+    * interpretation -> points from interpreted vertex (or many verices) to its (their) [interpretation](https://github.com/Jan-Matusiewicz/iqsolver/wiki/Interpretations).
+    * main-interpretation -> the interpretation which created virtual vertex
 * External
     * up, down, left, right, upleft, upright, downleft, downright - for relations between fields on a board (for example in chesss)
-    * custom - probably if in input data there are some labeled relations (like superior, worker, spouse in data relating people), then original labels will be mapped to consecutive relation numbers.
+    * custom - probably if in input data there are some labeled relations (like superior, worker, spouse in data concerning people), then original labels will be mapped to consecutive relation numbers.
