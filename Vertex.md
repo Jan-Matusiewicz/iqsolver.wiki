@@ -16,6 +16,6 @@ Vertex->ComplexVertex->SequenceVertex->MapVertex
 Vertex->VariableVertex
 
 Each vertex regardless of time has the following attributes:
-* virtual - boolean or maybe integer - virtuality
+* virtuality - integer - 0 for real vertices (loaded from input data), interpretations, facts. 
 * graph it belongs to
 * incoming and outgoing relations
